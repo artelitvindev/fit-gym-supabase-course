@@ -1,0 +1,39 @@
+Next.js 15 & Supabase - Fitness Center and Gym App Course - Promo
+
+
+Hello guys , welcome to the Fitness Center and Gym App Course. In this course, we will build a full-stack application 
+using Next.js 15 and Supabase. We will build a fitness center and gym app that allows users to sign up, log in, view their profile, 
+and book classes. We will also build an admin dashboard that allows admins to manage users, customers , subscriptions . 
+This course is perfect for anyone who wants to learn how to build a full-stack application with Next.js and Supabase. 
+By the end of this course, you will have a fully functional fitness center and gym app that you can use as a portfolio project. 
+So, let's get started!
+
+
+
+Project Tech Stack:
+-----------------------------------------------
+Next.js 15 - Frontend Framework
+Server Actions - Backend API
+Supabase - Database and Storage
+Clerk - Authentication and User Management
+Tailwind CSS - Styling
+Shadcn - UI Components
+Zustand - State Management
+
+
+Project Features:
+-----------------------------------------------
+Strong and secure authentication system using Clerk and Supabase
+User friendly and responsive design using Tailwind CSS and Shadcn
+Multiple user roles - Admin and Customer
+Users can view all available subscription plans and purchase them.
+Stripe integration for handling payments and subscriptions
+Users can view their profile and update their information
+Users can view all their previous subscriptions and payments
+Admin can view , create, update, and delete subscription plans
+Each subscription plan has a title, description, price (monthly , quarterly , half-yearly , yearly) , and features.
+Admin can view all users and customers (users who have purchased a subscription)
+Admin can view all subscriptions and payments
+Admin dashboard for managing users, customers, and subscriptions
+Complete project source code available on GitHub
+Q/A support from the instructor
